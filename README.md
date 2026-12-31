@@ -241,4 +241,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1757-recyclable-and-low-fat-products](https://github.com/Roman-pandey/Leetcode_Questions_Practice/tree/master/1757-recyclable-and-low-fat-products) |
 | [1978-employees-whose-manager-left-the-company](https://github.com/Roman-pandey/Leetcode_Questions_Practice/tree/master/1978-employees-whose-manager-left-the-company) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/Roman-pandey/Leetcode_Questions_Practice/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Roman-pandey/Leetcode_Questions_Practice/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
